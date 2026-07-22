@@ -11,9 +11,13 @@
 ## Entities & Devices
 - [All Entities](Entities)
 - [Sensors & Measurements](Entities#sensors)
+- [Binary Sensors](Entities#binary-sensors)
 - [Numbers (Setpoints)](Entities#numbers)
 - [Selects (Modes)](Entities#selects)
 - [Switches](Entities#switches)
+- [Climate](Entities#climate)
+- [Water Heater](Entities#water-heater)
+- [Button](Entities#button)
 
 ## Automation
 - [Services Reference](Services)
@@ -37,6 +41,6 @@
 ---
 
 **HA:** 2026.5.0+
-**Python:** 3.13+ · **pymodbus:** pymodbus>=3.12.1,<4.0 · **idm-heatpump-api[web]:** idm-heatpump-api[web]==0.8.0
+**Python:** 3.13+ · **pymodbus:** pymodbus>=3.12.1,<4.0 · **idm-heatpump-api[web]:** idm-heatpump-api[web]==0.8.3
 
 [GitHub](https://github.com/Xerolux/idm-heatpump-hass) · [Discussions](https://github.com/Xerolux/idm-heatpump-hass/discussions) · [Issues](https://github.com/Xerolux/idm-heatpump-hass/issues) · [HACS](https://hacs.xyz/)
