@@ -1,7 +1,11 @@
-# This page has moved
+# Local Navigator Web Interface
 
-This GitHub wiki is no longer maintained. The current version of this page lives on the project documentation website:
+**English** · [Local Navigator Web Interface](https://xerolux.github.io/idm-heatpump-hass/docs/local-web-interface/)
 
-**https://xerolux.github.io/idm-heatpump-hass/docs/local-web-interface/**
+**Deutsch** · [Lokale Web-Schnittstelle](https://xerolux.github.io/idm-heatpump-hass/docs/de/local-web-interface/)
 
-[Open the documentation home](https://xerolux.github.io/idm-heatpump-hass/docs/)
+The project publishes its documentation on GitHub Pages. These wiki links take you to the current guides in English and German.
+
+Die Projektdokumentation liegt auf GitHub Pages. Wähle dein Thema und die gewünschte Sprache.
+
+[All topics / Alle Themen](Home)

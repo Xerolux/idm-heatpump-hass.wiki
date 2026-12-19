@@ -1,7 +1,11 @@
-# This page has moved
+# IDM Heatpump Entities
 
-This GitHub wiki is no longer maintained. The current version of this page lives on the project documentation website:
+**English** · [IDM Heatpump Entities](https://xerolux.github.io/idm-heatpump-hass/docs/entities/)
 
-**https://xerolux.github.io/idm-heatpump-hass/docs/entities/**
+**Deutsch** · [Alle Entitäten](https://xerolux.github.io/idm-heatpump-hass/docs/de/entities/)
 
-[Open the documentation home](https://xerolux.github.io/idm-heatpump-hass/docs/)
+The project publishes its documentation on GitHub Pages. These wiki links take you to the current guides in English and German.
+
+Die Projektdokumentation liegt auf GitHub Pages. Wähle dein Thema und die gewünschte Sprache.
+
+[All topics / Alle Themen](Home)

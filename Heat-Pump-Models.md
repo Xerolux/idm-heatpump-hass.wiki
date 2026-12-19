@@ -1,0 +1,11 @@
+# IDM heat pump models
+
+**English** · [IDM heat pump models](https://xerolux.github.io/idm-heatpump-hass/docs/heat-pump-models/)
+
+**Deutsch** · [IDM-Wärmepumpen-Modelle](https://xerolux.github.io/idm-heatpump-hass/docs/de/heat-pump-models/)
+
+The project publishes its documentation on GitHub Pages. These wiki links take you to the current guides in English and German.
+
+Die Projektdokumentation liegt auf GitHub Pages. Wähle dein Thema und die gewünschte Sprache.
+
+[All topics / Alle Themen](Home)

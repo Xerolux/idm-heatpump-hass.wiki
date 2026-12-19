@@ -1,7 +1,11 @@
-# This page has moved
+# iDM Smart Energy and Comfort
 
-This GitHub wiki is no longer maintained. The current version of this page lives on the project documentation website:
+**English** · [iDM Smart Energy and Comfort](https://xerolux.github.io/idm-heatpump-hass/docs/smart-energy-and-comfort/)
 
-**https://xerolux.github.io/idm-heatpump-hass/docs/smart-energy-and-comfort/**
+**Deutsch** · [Smart Energy & Comfort](https://xerolux.github.io/idm-heatpump-hass/docs/de/smart-energy-and-comfort/)
 
-[Open the documentation home](https://xerolux.github.io/idm-heatpump-hass/docs/)
+The project publishes its documentation on GitHub Pages. These wiki links take you to the current guides in English and German.
+
+Die Projektdokumentation liegt auf GitHub Pages. Wähle dein Thema und die gewünschte Sprache.
+
+[All topics / Alle Themen](Home)
